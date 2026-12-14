@@ -420,7 +420,47 @@
     
     .contacts-bottom { margin-top: 4rem; padding-top: 2rem; border-top: 1px solid rgba(30, 30, 30, 0.1); display: flex; flex-direction: column; gap: 1rem; font-size: 0.85rem; color: rgba(30, 30, 30, 0.5); }
     @media (min-width: 768px) { .contacts-bottom { flex-direction: row; justify-content: space-between; } }
-  </style>
+  
+
+/* ===== SHARED DARK GLASS NAVIGATION ===== */
+.navbar-inner {
+  background: rgba(30, 30, 30, 0.60) !important;
+  border: 1px solid rgba(243, 239, 230, 0.10) !important;
+  backdrop-filter: blur(14px) saturate(140%) !important;
+  -webkit-backdrop-filter: blur(14px) saturate(140%) !important;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15) !important;
+}
+.nav-logo,
+.nav-link,
+.mobile-logo,
+.mobile-contact,
+.mobile-menu a {
+  color: #F3EFE6 !important;
+}
+.nav-logo:hover,
+.nav-link:hover,
+.nav-link.active,
+.mobile-logo:hover,
+.mobile-contact:hover,
+.mobile-menu a:hover {
+  color: #8CA888 !important;
+}
+.mobile-nav {
+  background: rgba(30, 30, 30, 0.80) !important;
+  border-bottom: 1px solid rgba(243, 239, 230, 0.10) !important;
+  backdrop-filter: blur(14px) saturate(140%) !important;
+  -webkit-backdrop-filter: blur(14px) saturate(140%) !important;
+}
+.mobile-menu {
+  background: rgba(30, 30, 30, 0.96) !important;
+  border: 1px solid rgba(243, 239, 230, 0.10) !important;
+  backdrop-filter: blur(15px) saturate(140%) !important;
+  -webkit-backdrop-filter: blur(15px) saturate(140%) !important;
+}
+.burger span {
+  background: #F3EFE6 !important;
+}
+</style>
 </head>
 <body>
 
@@ -492,7 +532,7 @@
           <div class="card-meta">
             <h3 class="card-title">Building Trust Early in a Wellness Onboarding</h3>
             <p class="card-desc">Building trust for practitioners and clients from the first screen. 19 usability issues identified, all fixed.</p>
-            <div class="card-tags"><span>UX Audit</span> <span>Usability Testing</span> <span>Trust</span></div>
+            <div class="card-tags"><span>UX Audit</span> <span>Usability Testing</span> <span>Trust</span> <span>B2B2C</span></div>
           </div>
         </a>
 
@@ -510,7 +550,7 @@
           <div class="card-meta">
             <h3 class="card-title">Traxr: From a Cluttered Backlink Tool to a Clearer Decision-Making Workspace</h3>
             <p class="card-desc">Simplifying a dense SEO backlink tool into a focused workspace — reducing visual noise and helping users make faster, better-informed decisions.</p>
-            <div class="card-tags"><span>SaaS Redesign</span> <span>Filtering</span> <span>Data Structure</span></div>
+            <div class="card-tags"><span>SaaS Redesign</span> <span>Filtering</span> <span>Data Structure</span> <span>B2B</span></div>
           </div>
         </a>
 
@@ -520,7 +560,7 @@
             <h3 class="card-title">Designing a Safe &amp; Engaging Community Experience for FemEntity</h3>
             <p class="card-desc">Leading the end-to-end design process across a team of 6 designers, from research and facilitation to design systems and prototyping.</p>
             <div class="card-tags">
-              <span>Design Leadership</span><span>Design Process</span><span>Facilitation</span>
+              <span>Design Leadership</span><span>Design Process</span><span>Facilitation</span><span>B2B2C</span>
             </div>
           </div>
         </a>
@@ -593,7 +633,7 @@
       </div>
 
       <div class="contacts-bottom">
-        <div>Designed and built with love by Ilona Sereda</div>
+        <div>Designed and built with love and AI by Ilona Sereda</div>
         <div>Portugal, 2026</div>
       </div>
     </div>

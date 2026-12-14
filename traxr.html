@@ -1806,7 +1806,47 @@ h1,h2,h3,h4,h5,h6,.nav-logo,.case-title,.case-section h2,.case-section h3,
   clip-path: inset(0 calc(100% - var(--position)) 0 0 round 12px) !important;
 }
 
-  </style>
+  
+
+/* ===== SHARED DARK GLASS NAVIGATION ===== */
+.navbar-inner {
+  background: rgba(30, 30, 30, 0.60) !important;
+  border: 1px solid rgba(243, 239, 230, 0.10) !important;
+  backdrop-filter: blur(14px) saturate(140%) !important;
+  -webkit-backdrop-filter: blur(14px) saturate(140%) !important;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15) !important;
+}
+.nav-logo,
+.nav-link,
+.mobile-logo,
+.mobile-contact,
+.mobile-menu a {
+  color: #F3EFE6 !important;
+}
+.nav-logo:hover,
+.nav-link:hover,
+.nav-link.active,
+.mobile-logo:hover,
+.mobile-contact:hover,
+.mobile-menu a:hover {
+  color: #8CA888 !important;
+}
+.mobile-nav {
+  background: rgba(30, 30, 30, 0.80) !important;
+  border-bottom: 1px solid rgba(243, 239, 230, 0.10) !important;
+  backdrop-filter: blur(14px) saturate(140%) !important;
+  -webkit-backdrop-filter: blur(14px) saturate(140%) !important;
+}
+.mobile-menu {
+  background: rgba(30, 30, 30, 0.96) !important;
+  border: 1px solid rgba(243, 239, 230, 0.10) !important;
+  backdrop-filter: blur(15px) saturate(140%) !important;
+  -webkit-backdrop-filter: blur(15px) saturate(140%) !important;
+}
+.burger span {
+  background: #F3EFE6 !important;
+}
+</style>
 </head>
 <body>
 
@@ -2166,7 +2206,7 @@ h1,h2,h3,h4,h5,h6,.nav-logo,.case-title,.case-section h2,.case-section h3,
       </div>
 
       <div class="contacts-bottom">
-        <div>Designed and built with love by Ilona Sereda</div>
+        <div>Designed and built with love and AI by Ilona Sereda</div>
         <div>Portugal, 2026</div>
       </div>
     </div>
